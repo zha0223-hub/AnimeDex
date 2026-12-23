@@ -4,4 +4,3 @@ flask
 yarl
 pycryptodomex
 gunicorn
-requests
