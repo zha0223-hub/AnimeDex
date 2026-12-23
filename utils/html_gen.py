@@ -118,7 +118,11 @@ def animeRecHtml2(data):
 
 
 def get_trending_html(data):
+    if not data:
+        return ""
     html = ""
+    for id, i in data:
+
     for id, i in data:
         try:
             img = i[5]
