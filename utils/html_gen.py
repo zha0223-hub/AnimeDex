@@ -131,7 +131,7 @@ for id, i in data:
         except:
             pass
 
-    return html
+return html
 
 
 def get_search_html(data):
